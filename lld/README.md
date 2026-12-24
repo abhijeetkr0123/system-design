@@ -21,29 +21,30 @@ that an interviewer can extend live without you rewriting anything.
 
 ## The schedule
 
-### Phase 1 — Fundamentals (Week 1: Dec 15–21)
-| Date | Day | Topic | Folder |
-|---|---|---|---|
-| Dec 15–16 | 0 | **C++ OOP from zero**, 5 parts: classes & objects · object lifetime · const & static · inheritance & polymorphism · ownership & smart pointers | `00-fundamentals/00-cpp-oop-basics` |
-| Dec 17 | 1 | OOP in C++ for LLD: encapsulation, abstraction, inheritance, polymorphism, interfaces, composition | `00-fundamentals/01-oop-cpp` |
-| Dec 18 | 2+3 | Modern C++ toolkit (`enum class`, `optional`, containers, exceptions; ownership already done in Day 0) + class relationships & UML | `00-fundamentals/02-modern-cpp`, `03-relationships-uml` |
-| Dec 19 | 4 | SOLID part 1: SRP, OCP, LSP (before/after code) | `00-fundamentals/04-solid` |
-| Dec 20 | 5 | SOLID part 2: ISP, DIP, dependency injection; DRY/KISS/YAGNI | `00-fundamentals/04-solid` |
-| Dec 21 | 6+7 | Layering (models / repositories / services / strategies / driver), learned by applying it in **mini machine coding #1** (timed 60 min): Library Management | `problems/00-library` |
+> **Revised Dec 23** (lost days to an emergency + Part 1 ran long). Lessons from Part 3 on are
+> leaner: fewer pauses, 2–3 tasks. Fundamentals + patterns finish **Dec 31**; real problems start **Jan 1**.
 
-### Phase 2 — Design Patterns + Concurrency (Week 2: Dec 22–28)
-| Day | Topic |
+### Phase 1 — Fundamentals (Dec 15 → Dec 27)
+| Date | Topic | Folder |
+|---|---|---|
+| Dec 15–22 | ✅ Part 1: classes & objects · Part 2 lesson: constructors, destructors, lifetime, RAII | `00-fundamentals/00-cpp-oop-basics` |
+| Dec 23 | Part 2 tasks 1–3 | `00-cpp-oop-basics/part2-object-lifetime` |
+| Dec 24 | Part 3: `const` & `static` (½ day) · Part 5: smart pointers & ownership (½ day) | `00-cpp-oop-basics` |
+| Dec 25 | **Part 4 + Day 1 merged**: inheritance, `virtual`, interfaces, polymorphism, composition | `00-cpp-oop-basics`, `01-oop-cpp` |
+| Dec 26 | Class relationships & UML, `enum class`, `optional` (½ day) · SOLID part 1: SRP, OCP, LSP (½ day) | `02-modern-cpp`, `03-relationships-uml`, `04-solid` |
+| Dec 27 | SOLID part 2: ISP, DIP, DI · **Mini machine coding #1** (timed 60 min): Library Management, learning layering by doing it | `04-solid`, `problems/00-library` |
+
+### Phase 2 — Design Patterns + Concurrency (Dec 28 → Dec 31)
+| Date | Topic |
 |---|---|
-| 8 | Strategy, Factory (simple + factory method), Abstract Factory |
-| 9 | Singleton (thread-safe), Builder, Prototype |
-| 10 | Observer, State |
-| 11 | Decorator, Adapter, Facade, Proxy, Composite |
-| 12 | Command, Chain of Responsibility, Template Method, Iterator |
-| 13 | Concurrency in C++: `thread`, `mutex`, `lock_guard`, `condition_variable`, `atomic`, producer–consumer |
-| 14 | **Mini machine coding #2** (timed 75 min): Vending Machine (State pattern) |
+| Dec 28 | Strategy, Factory (simple + factory method), Builder |
+| Dec 29 | Singleton (thread-safe), Observer, State |
+| Dec 30 | Decorator, Command (others like Adapter, Facade, Chain of Responsibility, Template Method are learned inside problems) |
+| Dec 31 | Concurrency basics: `thread`, `mutex`, `lock_guard`, `condition_variable` · **Mini machine coding #2** (timed 75 min): Vending Machine |
 
-### Phase 3 — Machine Coding Problems (Weeks 3–6: Dec 29 → Jan 25)
-One problem per day, **timed 90 min**, then review + refactor + notes.
+### Phase 3 — Machine Coding Problems (Jan 1 → Jan 25)
+One problem per day, **timed 90 min**, then review + refactor + notes (~22 problems).
+**HLD side slot starts Jan 1** (~1–1.5 h/day): fundamentals first, then classic designs. See `hld/README.md`.
 
 | Tier | Problems |
 |---|---|
@@ -56,6 +57,8 @@ One problem per day, **timed 90 min**, then review + refactor + notes.
 - 2 timed mocks per day on **unseen** problems, I play the interviewer (requirement changes mid-round).
 - Re-solve your 5 weakest problems from scratch.
 - Final revision of `cheatsheet.md`.
+- HLD: 1–2 mock designs.
+- Start applying (line up referrals and update your resume from ~mid-Jan so interviews land in Feb).
 
 ---
 
